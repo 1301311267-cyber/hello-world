@@ -30,11 +30,11 @@ function createCircle() {
 }
 
 function getRandomX() {
-    let randX = Math.random() * window.innerWidth - 100;
+    let randX = Math.random() * (window.innerWidth - 100);
     return randX;
 }
 
 function getRandomY() {
-    let randY = Math.random * window.innerHeight - 100;
+    let randY = Math.random() * (window.innerHeight - 100);
     return randY;
 }
